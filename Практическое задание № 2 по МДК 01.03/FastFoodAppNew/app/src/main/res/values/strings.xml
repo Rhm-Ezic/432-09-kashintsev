@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FastFood App</string>
+
+    <string name="logo_description">Логотип FastFood App</string>
+    <string name="welcome_title">Добро пожаловать!</string>
+    <string name="login_subtitle">Войдите, чтобы сделать заказ</string>
+    <string name="hint_login">Логин</string>
+    <string name="hint_password">Пароль</string>
+    <string name="btn_login">Войти</string>
+
+    <string name="error_empty_fields">Заполните логин и пароль</string>
+    <string name="error_password_length">Пароль должен содержать не менее 5 символов</string>
+
+    <string name="user_greeting">Вы вошли как: %1$s</string>
+    <string name="menu_title">Наше меню</string>
+    <string name="btn_add">Добавить</string>
+    <string name="toast_added_format">Добавлено в заказ: %1$s</string>
+    <string name="product_image_description">Изображение блюда</string>
+
+    <string name="cart_summary_empty">Корзина пуста</string>
+    <string name="cart_summary_format">Товаров: %1$d, сумма: %2$d ₽</string>
+    <string name="btn_go_to_order">Перейти к заказу</string>
+
+    <string name="order_title">Ваш заказ</string>
+    <string name="btn_back">Назад</string>
+    <string name="cart_empty">Корзина пуста</string>
+    <string name="cart_total">Итого:</string>
+    <string name="price_format">%1$d ₽</string>
+    <string name="btn_order">Оформить заказ</string>
+    <string name="btn_decrease">−</string>
+    <string name="btn_increase">+</string>
+
+    <string name="order_success">Заказ оформлен: %1$d руб.</string>
+    <string name="order_error">Не удалось сохранить заказ. Попробуйте ещё раз.</string>
+
+    <string name="product_burger_name">Классический бургер</string>
+    <string name="product_burger_description">Сочная котлета, салат, томаты и соус</string>
+
+    <string name="product_cheeseburger_name">Чизбургер</string>
+    <string name="product_cheeseburger_description">Котлета, двойной сыр и фирменный соус</string>
+
+    <string name="product_pepperoni_name">Пицца Пепперони</string>
+    <string name="product_pepperoni_description">Пепперони, томаты и сыр моцарелла</string>
+
+    <string name="product_margherita_name">Пицца Маргарита</string>
+    <string name="product_margherita_description">Томаты, моцарелла и базилик</string>
+
+    <string name="product_fries_name">Картофель фри</string>
+    <string name="product_fries_description">Хрустящий картофель с фирменным соусом</string>
+
+    <string name="product_cola_name">Кола</string>
+    <string name="product_cola_description">Coca-Cola, 0.5 л</string>
+</resources>
